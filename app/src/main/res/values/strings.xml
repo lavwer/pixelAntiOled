@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">pixelAntiOled</string>
+    <string name="menu_subtitle">Проверка и профилактика OLED-экрана</string>
+
+    <string name="mode_test_title">Тест</string>
+    <string name="mode_test_desc">Цвета и градиенты во весь экран. Тап — следующий экран, долгое нажатие или «Назад» — выход.</string>
+
+    <string name="mode_prevent_title">Профилактика</string>
+    <string name="mode_prevent_desc">Быстрая смена цветов во весь экран. Тап в любом месте или «Назад» — остановка.</string>
+
+    <string name="settings_title">Настройки профилактики</string>
+    <string name="hz_label">Частота смены цвета: %1$d Гц</string>
+    <string name="palette_title">Порядок цветов</string>
+    <string name="pal_rgb">R → G → B</string>
+    <string name="pal_rgb_bw">RGB + белый/чёрный</string>
+    <string name="pal_bw">Белый/чёрный</string>
+    <string name="pal_all">8 цветов</string>
+    <string name="reverse">Обратный порядок</string>
+
+    <string name="warn_title">Предупреждение</string>
+    <string name="warn_message">Быстрое мерцание может вызвать дискомфорт и опасно при светочувствительной эпилепсии. Выход: тап в любом месте экрана или «Назад».</string>
+    <string name="start">Запустить</string>
+    <string name="cancel">Отмена</string>
+</resources>
